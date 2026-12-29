@@ -1,0 +1,49 @@
+modLoader = "kotlinforforge"
+loaderVersion = "[4.11,)"
+license = "GPL-3.0"
+issueTrackerURL = "https://github.com/Bluexin/saoui/issues"
+
+[[mods]]
+modId = "mcui"
+version = "${version}"
+displayName = "Aincrad UI"
+# A URL to query for updates for this mod. See the JSON update specification https://mcforge.readthedocs.io/en/latest/gettingstarted/autoupdate/
+#updateJSONURL="https://change.me.example.invalid/updates.json"
+displayURL = "https://github.com/Bluexin/saoui/wiki"
+logoFile = "assets/saoui/textures/logo.png"
+credits = "All theme maintainers for building content and TheJackiMonster for the original SAOUI mod"
+authors = "Bluexin, Tencao"
+description = '''
+Interface no estilo Sword Art Online, com temas (SAO, ALO, Underworld, Medieval, Hex, OS) que mudam HUD e telas por resource pack.
+
+Sozinho: substitui HUD, inventário, título, morte e menus pela interface SAO e permite trocar de tema.
+
+Com outros mods (cada um continua funcionando sem a UI, com as telas dele):
+- Aincrad Market: saldo em Col no HUD e as telas de mercado, progressão e party no menu SAO.
+- Epic Arcana: página de magias no menu SAO e as telas do Arcana pintadas no tema.
+- Epic Vanguard: os companheiros que te seguem aparecem no HUD.
+- MCA: casamento e as telas do MCA (família, aldeia, busca de aldeões) pelo menu SAO.
+- MineColonies: a colônia mais próxima e as telas da Prefeitura pelo menu SAO.
+- Epic Fight: a estamina na barra do tema.
+'''
+
+[[dependencies.mcui]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mcui]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"
+
+#[[dependencies.mcui]]
+#modId = "architectury"
+#mandatory = true
+#versionRange = "[8.2.89,)"
+#ordering = "AFTER"
+#side = "BOTH"

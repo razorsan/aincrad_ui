@@ -1,0 +1,189 @@
+/* Tema Sombrio */
+/*
+`color` properties are meant for coloring text
+`background-color` properties are meant for coloring backgrounds (surprisingly)
+
+All colors have to (for now) be expressed as hex, in the format RRGGBBAA.
+If Alpha is omitted, it will default to FF (opaque).
+ */
+
+/* Defaults used for most stuff */
+* {
+    background-color: #241C2AF2;
+    color: #E8D5B0FF;
+}
+
+/* Defaults used for most stuff when hovered */
+:hover {
+    background-color: #9E1832FF;
+    color: #FFF0D4FF;
+}
+
+/* Defaults used for most stuff when disabled */
+:disabled {
+    background-color: #3A3442FF;
+    color: #8E8698FF;
+}
+
+/* Confirm button */
+.confirm {
+    background-color: #B88635FF;
+}
+
+/* Confirm button when hovered */
+.confirm:hover {
+    background-color: #E0AA4CFF;
+}
+
+/* Cancel button */
+.cancel {
+    background-color: #7A1224FF;
+}
+
+/* Cancel button when hovered */
+.cancel:hover {
+    background-color: #B81D38FF;
+}
+
+/* Popup color */
+.popup {
+    background-color: #1C1622F2; /* not used yet (see default) */
+    color: #E5B054FF; /* only used for the title. Will be split later */
+}
+
+/* Painéis: Perfil, Efeitos/Durabilidade, inventário e popups. Sem isto ficam claros, como no SAO. */
+.panel {
+    background-color: #1C1622F5;
+    color: #E8D5B0FF;
+}
+
+/* Filete, seleção e contorno dos painéis */
+.panel .accent {
+    background-color: #D8963AFF;
+}
+
+/* Saldo de Col */
+.panel .gold {
+    color: #FFD27AFF;
+}
+
+/* Barra de XP */
+.panel .xp {
+    background-color: #8A5CE0FF;
+}
+
+/* Barra de mana do Grimório */
+.panel .mana {
+    background-color: #8A5CE0FF;
+}
+
+/* Unused atm */
+.cursor {
+    background-color: #8EE1E8;
+}
+
+/* Unused atm */
+.dead {
+    background-color: #C94141FF;
+}
+
+/* Unused atm */
+.hardcore-dead {
+    background-color: #990000FF;
+}
+
+/* These are used for mob hp bars.
+   To use them in HUD, you can use `<rgba>healthStep.rgba</rgba>` and it will get styled accordingly.
+ */
+
+/* [0.0f, 0.1f] */
+.hp .very_low {
+    background-color: #570A16FF;
+}
+
+/* ]0.1f, 0.2f] */
+.hp .low {
+    background-color: #851422FF;
+}
+
+/* ]0.2f, 0.3f] */
+.hp .very_damaged {
+    background-color: #B03A20FF;
+}
+
+/* ]0.3f, 0.4f] */
+.hp .damaged {
+    background-color: #D4722AFF;
+}
+
+/* ]0.4f, 0.5f] */
+.hp .okay {
+    background-color: #BD1C34FF;
+}
+
+/* ]0.5f, 1.0f] */
+.hp .good {
+    background-color: #D61E3AFF;
+}
+
+/* creative */
+.hp .creative {
+    background-color: #A87CE8FF;
+}
+
+/*
+ * Used for passive mobs, friendly NPCs and nice players by default.
+ */
+.cursor .innocent {
+    background-color: #93F43EFF;
+}
+
+/*
+ * Used for mobs not targeting you, and harmful players by default.
+ */
+.cursor .violent {
+    background-color: #F49B00FF;
+}
+
+/*
+ * Used for mobs targeting you, and criminal players by default.
+ */
+.cursor .killer {
+    background-color: #B91111FF;
+}
+
+/*
+ * Used for bosses by default.
+ */
+.cursor .boss {
+    background-color: #BD0000FF;
+}
+
+/*
+ * Used for creative players by default.
+ */
+.cursor .creative {
+    background-color: #4CEDC5FF;
+}
+
+/*
+ * Used for GM players by default (OP mode on servers).
+ */
+.cursor .op {
+    background-color: #000000FF;
+}
+
+/*
+ * Grey.
+ * Used for errors by default.
+ */
+.cursor .invalid {
+    background-color: #8B8B8BFF;
+}
+
+/*
+ * Used for devs of the SAOUI by default.
+ */
+.cursor .gamemaster {
+    background-color: #79139EFF;
+}
